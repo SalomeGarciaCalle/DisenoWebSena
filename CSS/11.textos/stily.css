@@ -1,0 +1,97 @@
+h1{
+    text-align: center;
+    font-family:'PACIFICO';
+    color: rgb(238, 47, 136);
+    background-color: rgb(247, 245, 245);
+}
+@font-face {
+    font-family: 'PACIFICO';
+    font-style: normal;
+    font-weight: 400;
+    src: url('fonts/Pacifico-Regular.ttf');
+}
+
+.salome{
+    font-family:'Salome';
+    color: rgb(235, 52, 219);
+   
+}
+@font-face {
+    font-family: 'Salome';
+    font-style: normal;
+    font-weight: 900    ;
+    src: url('fonts/Honk-Regular-VariableFont_MORF\,SHLN.ttf');
+
+
+
+}
+.cita{
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    color: rgb(189, 33, 168);
+    line-height: 1.5;
+    padding: 40px;
+    background-color: rgb(213, 228, 241) ;
+    font-size: 25px;
+
+}
+.sombreado{
+    text-shadow: 2px 2px 4px rgb(236, 97, 183);
+}
+.subrayado {
+  text-decoration: underline red double 1px;
+}
+.mayuscula{
+    text-transform: uppercase;
+}
+.minuscula{
+    text-transform: lowercase;
+}
+.inicialmayuscula{
+    text-transform: uppercase initial
+}
+
+.teto{
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgb(236, 97, 183);
+    text-decoration-line: underline;
+    text-decoration-style: wavy blue;
+    
+
+}
+@font-face {
+    font-family: 'teto';
+    font-style: normal;
+    font-weight: 900    ;
+    src: url('fonts/Montserrat-VariableFont_wght.ttf');
+}
+.caja-morada{
+    text-align: center  ;
+    border: 5PX double violet;
+}
+.caja1{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(233, 244, 245);
+}
+.caja3{
+ width: 110px;
+    height: 40px;
+background-color: rgb(10, 13, 177);}
+
+.caja2{
+margin: 0 auto;
+    width: 500px;
+    background-color: rgb(200, 161, 233);
+}
+.cita{
+    font-family:Arial, Helvetica, sans-serif;
+    color: black;
+    width: 80%;
+    height: 80px;
+    background-color: rgb(187, 187, 187);
+    font-size: 8px;
+    overflow-y: auto ;
+    overflow-anchor: auto;
+}

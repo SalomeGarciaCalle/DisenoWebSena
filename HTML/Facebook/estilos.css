@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f0f2f5;
+
+}
+.hero{
+    width: 100%;
+    height: 100vh;
+    /* margin-top: 20px;
+    margin-bottom: 20px; */
+    /* margin: 20px 0; */
+    margin-block: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+img{
+    width: 360px;
+}
+.imagen{
+    height: 349.8px;
+    width: 496px;
+    min-width: 496px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+.formulario{
+    width: 100%;
+    height: 349.8px;
+    padding: 10px;
+    min-width: 396px;
+    box-shadow: 2px 2px 4px grey;
+    border-radius: 5px;
+    background-size: cover;
+    text-align: center;
+    background-color: white;
+}
+input{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    margin: 10px;
+    width: 90%;
+    padding: 14px 10px;
+    font-size: 17px;
+
+}
+input:focus{
+    border: 1px solid #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0);
+
+
+}
+.azul{
+    font-family:  Helvetica, arial, sans-serif;
+    color: #9bff;
+    font-size: 14px;
+    font-weight: 500;
+}
+.card{
+    width: 396px;
+    height: 449.8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.texto{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+/* [type='text'],[type='password']{
+    margin: 10px;
+    width: 90%;
+    padding: 14px 10px;
+    border-radius: 6px;
+    font-size: 17px; */
+
+/* } */
+/* {
+    margin: 10px;
+    width: 90%;
+    padding: 14px 10px;
+    border-radius: 6px;
+    font-size: 17px;
+
+} */
+ .azul{
+    background-color: #1877f2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 5 px 10 px;
+    padding: 0 16px;
+    width: 90%;
+    height: 50px;
+    cursor: pointer;
+ }
+ .verde{
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    line-height: 48px;
+    margin: 20px;
+    padding: 0 16px;
+    background-color: #42b72a;
+    color: white;
+    font-weight: bold;
+    box-sizing: content-box;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+ }
+ h2{
+    margin: 10px;
+    font-size: 15px;
+    font-weight: lighter;
+
+ }
+ h2 a {
+    text-decoration:none;
+    color: rgb(67, 125, 240);
+
+ }
+ hr{
+    margin: 10px;
+
+ }
+ p a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+
+ }
+ p a :hover{
+    text-decoration: none;
+ }

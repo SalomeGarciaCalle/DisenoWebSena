@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="imagenes-contenedor">
+        <div class="imagen">
+            <img src="img/blastoise.png" alt="blastoise" onclick="sonido">
+            <audio id="misonido" src="bulbasaur.mp3"></audio>
+            <script>
+function sonido () {
+  var audio = document.getElementById("sonido");
+    audio.play();
+}
+</script>
+            <span class="nombre"></span>
+            <span class="text"></span>
+        </div>
+        <div class="imagen">
+            <img src="img/bulbasaur.png" alt="bulbasaur">
+            <span class="nombre"></span>
+            <span class="text"></span>
+        </div>
+        <div class="imagen">
+            <img src="img/charizard.png" alt="charizard">
+            <span class="nombre"></span>
+            <span class="text"></span>
+        </div>
+        <div class="imagen">
+            <img src="img/gengar.png" alt="gengar">
+            <span class="nombre"></span>
+            <span class="text"></span>
+        </div>
+        <div class="imagen">
+            <img src="img/squirtle.png" alt="squirtle">
+            <span class="nombre"></span>
+            <span class="text"></span>
+        </div>
+    </div>
+    
+</body>
+</html>

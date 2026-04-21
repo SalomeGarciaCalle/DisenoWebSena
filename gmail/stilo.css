@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #ebf0f8;
+    font-family: Arial, sans-serif;
+}
+span{
+
+    width: 100vh;
+    text-align: center;
+    font-size: 100px;
+    font-weight: 100px;
+}
+.texto{
+  width: 100px;
+  height: 100px;
+    text-align:left;
+    margin-bottom: 100px;
+}
+.card {
+    height: 450px;
+    margin: 20px auto;
+    background-color: white;
+    width: 1100px;
+    min-height: 450px;
+    display: flex;
+    flex-direction: flex;
+    align-items: flex-start;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    gap: 15px;
+}
+h2 {
+    font-size: 150px;
+    margin: 10px 0;
+    color: #202124;
+}
+
+.imagen {
+      margin-bottom: 15px;
+    margin-top: 15px;
+    height: 50vh; 
+    width: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.imagen p {
+    margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+.imagen h2{
+     margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 50px;
+    width: 500px;
+    font-size: 30px;
+
+
+}       
+.imagen img {
+     margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 1px;
+    margin-right: 15px;}
+
+    .formulario{
+
+    margin-left: 300px;
+    margin-top: 100PX;
+    margin-bottom: 1000px;
+    width: 100%;
+    height: 349.8px;
+    padding: 10px;
+    text-align:justify;
+}
+.imagen{
+    font-size: 50%;
+}
+.texto{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+.azul{
+    
+    margin-left: 300px;
+    margin-top: 100px;
+    
+    font-family:  Helvetica, arial, sans-serif;
+            background-color: #1a73e8; /* Un azul similar al de Google */
+            color: white;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 25px;
+            box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14),
+                        0 3px 1px -2px rgba(0, 0, 0, 0.2),
+                        0 1px 5px 0 rgba(0, 0, 0, 0.12);
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+    
+        ;}
+            
+
+            .blanco{
+               
+            font-family:  Helvetica, arial, sans-serif;
+            background-color: #f7f7f8; /* Un azul similar al de Google */
+            color: rgb(0, 4, 246);
+            padding: 10px 24px;
+            border: none;
+            border-radius: 25px;
+            box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14),
+                        0 3px 1px -2px rgba(0, 0, 0, 0.2),
+                        0 1px 5px 0 rgba(0, 0, 0, 0.12);
+            font-size: 16px;
+            font-weight: 450px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            }
+
+    [type='email'],[type='password']{
+    margin: 10px;
+    width: 90%;
+    padding: 14px 10px;
+    border-radius: 6px;
+
+    font-size: 17px; }
+ h2{
+
+    margin: 10px;
+    font-size: 15px;
+    font-weight: lighter;
+
+ }
+ 
+
+
+.card p {
+    font-size: 15px;
+    width: 400px;
+    height: 50;
+}
+.card button {
+    
+    display: inline;
+  
+    
+   
+}

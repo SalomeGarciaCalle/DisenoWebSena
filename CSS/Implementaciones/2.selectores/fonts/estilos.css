@@ -1,0 +1,92 @@
+/* <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilos en Css</title>
+</head>
+<body>
+    <!-- Implementacion del CSS en Bloque -->
+    <style>
+        h1{
+            text-align: center;
+            background-color: black;
+            color: cadetblue;
+            font-size: 30 px
+            
+        }
+        
+        
+    </style>    
+    <style>
+        p{
+            color: darkred;
+
+            margin-right: 10px;
+            margin: 100px;
+        }
+         .caja-naranja{
+            color: green;
+
+            margin-right: 1000px;
+            margin: 10px;}
+    </style>
+   
+        
+    
+    /* <!-- Implementacion del CSS en la linea --> */
+    /* <h1 >Implementacion de CSS</h1>
+
+    <h2 style="background-color: rgb(250, 231, 125);">Uso en textos</h2>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti exercitationem quis velit dignissimos iste. Harum magnam quae id obcaecati et enim? Ea tempora soluta, praesentium ipsum explicabo neque tempore placeat tenetur exercitationem, iste provident debitis ut. Velit quos sit ullam delectus molestias iusto odio earum nesciunt alias dolorem. Dicta, nemo eos quia perferendis voluptatem placeat aliquam magnam quas nihil pariatur ab repellat, similique cupiditate nam architecto perspiciatis doloribus facilis deleniti alias provident! Blanditiis ad asperiores veniam molestiae, maxime laboriosam quas necessitatibus repellendus unde suscipit facilis sunt, sequi, expedita delectus dolorum. Perferendis, rem! Amet suscipit inventore quae obcaecati doloribus libero similique?</p>
+
+    <h3 >Este es un titulo en H3</h3>
+   <p class="caja-naranja"> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reprehenderit, dignissimos quis! Ducimus enim hic excepturi molestias numquam odit tempore quisquam! </p>
+</body>
+/* </html> */ 
+*{
+    margin: 20;
+    padding: 10;
+    box-sizing: border-box;
+}
+#logo{
+    box-shadow: 2px 3px 4px;
+    color: rgb(216, 11, 11);
+    border-radius: 8px;
+    padding: 10px;
+}
+.naranja{
+    color: rgb(201, 29, 186);
+background-color: rgb(28, 146, 101);
+}
+.destacada{
+    font-size: x-large;
+    color: darkslateblue;
+    background-color: aqua;
+
+}
+.p{
+    color: rgb(rgb(189, 85, 85), green, blue);
+}
+strong{
+    color: blue;
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 19px;
+}
+
+/* selector por atributo */
+[type="text"] , [type="password"] , [type="email"]{
+   
+    border: 2px solid rgb(60, 197, 26);
+     border-radius: 10px;
+     background-color: rgb(211, 209, 207);
+}
+.destacada.hover{
+     color: rgb(235, 231, 11);
+}
+/* selector pseudo elemento :: palabra reservada  */
+.mayuscula::first-letter{
+    font-size: 100000 px;
+    color: brown;
+}

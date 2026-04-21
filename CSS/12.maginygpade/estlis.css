@@ -1,0 +1,23 @@
+.caja-naranja{
+    background-color:rgb(186, 186, 207);
+    width: 300px;
+    height: 300px;
+
+    margin: 0 auto;
+      padding-top: 180px;
+      padding-left: 120px ;
+
+
+}
+.caja-morada{
+    background-color: rgb(226, 34, 8);
+    width: 100px;
+    height: 100px;
+  margin: 5% 20px 30px 40px;
+
+}   
+.morado{
+    background-color: blueviolet;
+ padding-top: 180px;
+      padding-left: 120px ;
+    padding-bottom: 190PX;}
